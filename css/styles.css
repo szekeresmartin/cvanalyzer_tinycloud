@@ -1,0 +1,20 @@
+/* A body egy kis paddinget és háttérszínt kap */
+body {
+  font-family: sans-serif;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+/* A textarea helyén lévő szerkesztő környezete */
+.tox-tinymce {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 4px;
+}
+
+/* Gomb stílusa */
+#get-content {
+  margin-top: 10px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+}
